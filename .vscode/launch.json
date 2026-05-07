@@ -1,0 +1,23 @@
+{
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/maxim/OneDrive/Documentos/Faculdade/Introdução_á_programação/Linguagem_C",
+      "program": "c:/Users/maxim/OneDrive/Documentos/Faculdade/Introdução_á_programação/Linguagem_C/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ]
+    }
+  ]
+}
